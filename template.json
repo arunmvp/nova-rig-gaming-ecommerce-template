@@ -1,0 +1,36 @@
+{
+  "repository": "nova-rig-gaming-ecommerce-template",
+  "product": "Nova Rig Premium Gaming Ecommerce Template",
+  "slug": "nova-rig-gaming-ecommerce-template",
+  "category": "Ecommerce",
+  "subcategory": "Gaming Storefront",
+  "summary": "Premium $52 Next.js gaming ecommerce template for PC builds, accessories, hardware drops, product showcases, and high-converting tech storefronts.",
+  "priceUsd": 52,
+  "productUrl": "https://www.mtverse.dev/templates/nova-rig-gaming-ecommerce-template",
+  "detailPageUrl": "https://www.mtverse.dev/templates/nova-rig-gaming-ecommerce-template",
+  "previewImage": "preview.png",
+  "technology": [
+    "Next.js"
+  ],
+  "features": [
+    "Premium gaming and hardware storefront UI",
+    "Bold product launch sections for PC rigs and accessories",
+    "Smooth scroll and motion-ready landing experience",
+    "Responsive ecommerce blocks for product marketing",
+    "Reusable feature, comparison, trust, FAQ, and CTA sections",
+    "Pro tier package with separate $52 checkout support"
+  ],
+  "tags": [
+    "gaming ecommerce",
+    "pc store template",
+    "gaming hardware",
+    "nextjs ecommerce",
+    "tech storefront",
+    "esports shop",
+    "premium pro template",
+    "product launch"
+  ],
+  "sourceIncluded": false,
+  "sourceAccess": "Authenticated purchase from mtverse",
+  "updatedAt": "2026-07-30"
+}
